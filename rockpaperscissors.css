@@ -1,0 +1,35 @@
+* {
+    font-family: Chalkboard;
+    text-align: center;
+}
+
+h1 {
+    color: #054f74;
+    font-size: 70px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 50px;
+    margin-bottom: 20px;
+    margin-top: 0px;
+}
+
+#results {
+    overflow: scroll;
+    max-height: 400px;
+}
+button {
+height: 120px;
+    width: 240px;
+    font-size: 47px;
+    background-color: #a3c6d6;
+    color: #292929;
+    border-radius: 20%;
+}
+
+p {
+    font-size: 40px;
+    margin: 20px;
+}
